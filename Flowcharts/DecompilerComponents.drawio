@@ -1,0 +1,702 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.4" pages="9">
+  <diagram name="Loader" id="RHLMEs_v-qyIQ056Q6IQ">
+    <mxGraphModel dx="1424" dy="1014" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="V153pbpIJXldlTzp2XHh-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="V153pbpIJXldlTzp2XHh-1" target="V153pbpIJXldlTzp2XHh-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-1" value="Loading an EXE file" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-40" y="-270" width="130" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="V153pbpIJXldlTzp2XHh-2" target="V153pbpIJXldlTzp2XHh-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-2" value="Getting the absolute path to an EXE file" style="whiteSpace=wrap;html=1;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="260" y="-270" width="130" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="V153pbpIJXldlTzp2XHh-4" target="V153pbpIJXldlTzp2XHh-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-4" value="Opening the file for reading" style="whiteSpace=wrap;html=1;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="540" y="-270" width="130" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="V153pbpIJXldlTzp2XHh-6" target="V153pbpIJXldlTzp2XHh-8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-6" value="File Validation (Validator)" style="whiteSpace=wrap;html=1;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="540" y="-140" width="130" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="V153pbpIJXldlTzp2XHh-8" target="V153pbpIJXldlTzp2XHh-10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="V153pbpIJXldlTzp2XHh-8" target="V153pbpIJXldlTzp2XHh-12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-8" value="Is the file an EXE?" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="240" y="-20" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-10" value="Printing an error message" style="whiteSpace=wrap;html=1;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="540" width="130" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="V153pbpIJXldlTzp2XHh-12" target="V153pbpIJXldlTzp2XHh-16" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-12" value="Creating an internal data structure (Metadata Model)" style="whiteSpace=wrap;html=1;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-40" width="130" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="V153pbpIJXldlTzp2XHh-16" target="V153pbpIJXldlTzp2XHh-18" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-16" value="Sending information to logic layer" style="whiteSpace=wrap;html=1;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-40" y="140" width="130" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-18" value="Ending loader operations and moving to disassembler component" style="whiteSpace=wrap;html=1;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="192.5" y="240" width="265" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-21" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 51, 51)); font-size: 16px;&quot;&gt;Error&lt;/font&gt;" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="430" y="10" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-22" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(102, 255, 102)); font-size: 16px;&quot;&gt;valid&lt;/font&gt;" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="132.5" y="10" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TkKhV8EGLdKil0wom8Ak-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;startSize=8;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" target="V153pbpIJXldlTzp2XHh-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="-360" as="targetPoint" />
+            <mxPoint x="225" y="-360" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TkKhV8EGLdKil0wom8Ak-3" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Loader&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#E6FFCC);fontColor=light-dark(#000000,#000000);" vertex="1" parent="1">
+          <mxGeometry x="225" y="-400" width="200" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="s52L-3zA56iiN0PNRpma" name="Disassembler">
+    <mxGraphModel dx="912" dy="996" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="h2bsky2TbsAR1xTuOprA-24" edge="1" parent="1" source="h2bsky2TbsAR1xTuOprA-4" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="h2bsky2TbsAR1xTuOprA-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Receive Metadata &amp;amp; Streams from Loader" vertex="1">
+          <mxGeometry height="80" width="200" x="-80" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-23" edge="1" parent="1" source="h2bsky2TbsAR1xTuOprA-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;startSize=8;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="h2bsky2TbsAR1xTuOprA-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="-100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#CCFFCC);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0)); font-size: 16px;&quot;&gt;Disassembler&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="230" y="-130" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-25" edge="1" parent="1" source="h2bsky2TbsAR1xTuOprA-7" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;startSize=8;endSize=8;" target="h2bsky2TbsAR1xTuOprA-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Initialize Disassembler Engine" vertex="1">
+          <mxGeometry height="80" width="200" x="230" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Extract Method Bodies&lt;div&gt;&amp;nbsp;(#~ / Tables Stream)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="520" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-27" edge="1" parent="1" source="h2bsky2TbsAR1xTuOprA-9" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="h2bsky2TbsAR1xTuOprA-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Read IL Bytecode Stream" vertex="1">
+          <mxGeometry height="80" width="200" x="520" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-28" edge="1" parent="1" source="h2bsky2TbsAR1xTuOprA-10" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;startSize=8;endSize=8;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="h2bsky2TbsAR1xTuOprA-11">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Decode Next IL instruction" vertex="1">
+          <mxGeometry height="80" width="200" x="240" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-49" edge="1" parent="1" source="h2bsky2TbsAR1xTuOprA-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;startSize=8;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="h2bsky2TbsAR1xTuOprA-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="19.75" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Lookup Instruction Metadata (opcode, operand)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="-80" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-26" edge="1" parent="1" source="h2bsky2TbsAR1xTuOprA-13" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="h2bsky2TbsAR1xTuOprA-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="For each method body" vertex="1">
+          <mxGeometry height="40" width="200" x="520" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-31" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="110" width="280" x="-80" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-12" parent="h2bsky2TbsAR1xTuOprA-31" style="rounded=0;whiteSpace=wrap;html=1;" value="Parse Instruction Operands (format, values)" vertex="1">
+          <mxGeometry height="40" width="280" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-29" parent="h2bsky2TbsAR1xTuOprA-31" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;If Operand is a Token / Reference:&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center;&quot;&gt;- Lookup in #Strings, #Blob, #US or #GUID stream&lt;/div&gt;&lt;div&gt;- Resolve actual value&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="280" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-50" edge="1" parent="1" source="h2bsky2TbsAR1xTuOprA-34" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="h2bsky2TbsAR1xTuOprA-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Create Internal Instruction Representation (opcode + resolved operands)" vertex="1">
+          <mxGeometry height="80" width="240" x="290" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-36" edge="1" parent="1" source="h2bsky2TbsAR1xTuOprA-29" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;fontSize=12;startSize=8;endSize=8;" target="h2bsky2TbsAR1xTuOprA-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-41" edge="1" parent="1" source="h2bsky2TbsAR1xTuOprA-37" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="h2bsky2TbsAR1xTuOprA-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Add Instruction to Current Method List&amp;nbsp;" vertex="1">
+          <mxGeometry height="80" width="200" x="310" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-55" edge="1" parent="1" source="h2bsky2TbsAR1xTuOprA-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;fontSize=12;startSize=8;endSize=8;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="h2bsky2TbsAR1xTuOprA-37">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="139.75" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ph40tvZ8COwWDSdq9izg-3" edge="1" parent="1" source="h2bsky2TbsAR1xTuOprA-48" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="ph40tvZ8COwWDSdq9izg-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Generate full Instruction List for all Methods" vertex="1">
+          <mxGeometry height="80" width="200" x="640" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="J5YDEyb2iWU-xMzl09n3-2" edge="1" parent="1" source="ph40tvZ8COwWDSdq9izg-2" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="SGALgGWQfuacvVmnExHB-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ph40tvZ8COwWDSdq9izg-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Send Instruction Lists to Idioms Component" vertex="1">
+          <mxGeometry height="80" width="200" x="310" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="SGALgGWQfuacvVmnExHB-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Ending Disassembler operations and moving to Idioms component&amp;nbsp;" vertex="1">
+          <mxGeometry height="90" width="240" x="290" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Add Instruction to Current Method List&amp;nbsp;" vertex="1">
+          <mxGeometry height="80" width="200" x="630" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-47" edge="1" parent="1" source="h2bsky2TbsAR1xTuOprA-40" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="h2bsky2TbsAR1xTuOprA-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-43" edge="1" parent="1" source="h2bsky2TbsAR1xTuOprA-40" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="h2bsky2TbsAR1xTuOprA-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-40" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="All Methods Decoded?" vertex="1">
+          <mxGeometry height="110" width="180" x="320" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Finalize Current Method Instruction&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;List&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="-20" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px; color: light-dark(rgb(0, 0, 0), rgb(255, 51, 51));&quot;&gt;No&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="230" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-51" edge="1" parent="1" source="h2bsky2TbsAR1xTuOprA-44" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;startSize=8;endSize=8;" target="h2bsky2TbsAR1xTuOprA-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h2bsky2TbsAR1xTuOprA-52" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px; color: light-dark(rgb(0, 0, 0), rgb(128, 255, 0));&quot;&gt;Yes&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="530" y="730" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="iy656HXXm2h2915bE6BL" name="Idioms">
+    <mxGraphModel dx="1253" dy="1393" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ZenuyS1JQsbXaudJ53cE-1" edge="1" parent="1" source="X_bP4pz7LTSwBzmOi3Fk-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="YnYiFKeBfyN2lNuFSjYl-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-110" y="-10" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X_bP4pz7LTSwBzmOi3Fk-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#CCFFE6);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0)); font-size: 16px;&quot;&gt;Idioms&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="90" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="ZenuyS1JQsbXaudJ53cE-3" edge="1" parent="1" source="YnYiFKeBfyN2lNuFSjYl-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ZenuyS1JQsbXaudJ53cE-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YnYiFKeBfyN2lNuFSjYl-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Get Method IL from Disassembler" vertex="1">
+          <mxGeometry height="80" width="200" x="-260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="VUJ-vCb2hAb0hR-sRPP2-10" edge="1" parent="1" source="ZenuyS1JQsbXaudJ53cE-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ZenuyS1JQsbXaudJ53cE-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZenuyS1JQsbXaudJ53cE-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Initialize Instruction Pointer" vertex="1">
+          <mxGeometry height="80" width="200" x="90" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="VUJ-vCb2hAb0hR-sRPP2-12" edge="1" parent="1" source="ZenuyS1JQsbXaudJ53cE-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ZenuyS1JQsbXaudJ53cE-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="210" />
+              <mxPoint x="-160" y="210" />
+            </Array>
+            <mxPoint x="20" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZenuyS1JQsbXaudJ53cE-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Loop through Instruction in Method" vertex="1">
+          <mxGeometry height="80" width="200" x="410" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ZenuyS1JQsbXaudJ53cE-8" edge="1" parent="1" source="ZenuyS1JQsbXaudJ53cE-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ZenuyS1JQsbXaudJ53cE-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZenuyS1JQsbXaudJ53cE-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="Identify Patterns / Repeated Sequences (CIL sequences that represent logical structures)" vertex="1">
+          <mxGeometry height="80" width="200" x="-260" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="ZenuyS1JQsbXaudJ53cE-12" edge="1" parent="1" source="ZenuyS1JQsbXaudJ53cE-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ZenuyS1JQsbXaudJ53cE-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="465" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZenuyS1JQsbXaudJ53cE-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="Convert IL Sequence to High-Level Logical Construct&amp;nbsp;" vertex="1">
+          <mxGeometry height="80" width="200" x="80" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="ZenuyS1JQsbXaudJ53cE-9" edge="1" parent="1" source="ZenuyS1JQsbXaudJ53cE-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ZenuyS1JQsbXaudJ53cE-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="455" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZenuyS1JQsbXaudJ53cE-13" edge="1" parent="1" source="ZenuyS1JQsbXaudJ53cE-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ZenuyS1JQsbXaudJ53cE-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="345" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZenuyS1JQsbXaudJ53cE-7" parent="1" style="rhombus;whiteSpace=wrap;html=1;container=0;" value="IL Sequences match patterns?" vertex="1">
+          <mxGeometry height="110" width="160" x="100" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="VUJ-vCb2hAb0hR-sRPP2-4" edge="1" parent="1" source="ZenuyS1JQsbXaudJ53cE-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="VUJ-vCb2hAb0hR-sRPP2-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZenuyS1JQsbXaudJ53cE-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="Merge Instructions into Single Logical Command" vertex="1">
+          <mxGeometry height="80" width="200" x="400" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="2Yks6-p3_VGRtHQe4ivS-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" value="&lt;font style=&quot;font-size: 16px; color: light-dark(rgb(0, 0, 0), rgb(128, 255, 0));&quot;&gt;Yes&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="130" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="VUJ-vCb2hAb0hR-sRPP2-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" value="&lt;font style=&quot;font-size: 16px; color: light-dark(rgb(0, 0, 0), rgb(255, 51, 51));&quot;&gt;No&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="350" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="2vdST1qDRZOJ155fcXQ3-2" edge="1" parent="1" source="VUJ-vCb2hAb0hR-sRPP2-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="VUJ-vCb2hAb0hR-sRPP2-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VUJ-vCb2hAb0hR-sRPP2-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="Update Method Data Structure" vertex="1">
+          <mxGeometry height="80" width="200" x="400" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="2vdST1qDRZOJ155fcXQ3-3" edge="1" parent="1" source="VUJ-vCb2hAb0hR-sRPP2-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="VUJ-vCb2hAb0hR-sRPP2-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2vdST1qDRZOJ155fcXQ3-5" edge="1" parent="1" source="VUJ-vCb2hAb0hR-sRPP2-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="VUJ-vCb2hAb0hR-sRPP2-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="180" y="795" />
+              <mxPoint x="500" y="795" />
+            </Array>
+            <mxPoint x="500" y="805" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VUJ-vCb2hAb0hR-sRPP2-6" parent="1" style="rhombus;whiteSpace=wrap;html=1;container=0;" value="&amp;nbsp; &amp;nbsp;All Instructions&amp;nbsp; &amp;nbsp; Processed?&amp;nbsp; &amp;nbsp;" vertex="1">
+          <mxGeometry height="110" width="160" x="100" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="TTIczvkSdr2adLJTEuLy-2" edge="1" parent="1" source="VUJ-vCb2hAb0hR-sRPP2-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="TTIczvkSdr2adLJTEuLy-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VUJ-vCb2hAb0hR-sRPP2-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="Output Method with Logical Structures to Program Analysis" vertex="1">
+          <mxGeometry height="80" width="200" x="-250" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="2vdST1qDRZOJ155fcXQ3-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" value="&lt;font style=&quot;font-size: 16px; color: light-dark(rgb(0, 0, 0), rgb(255, 51, 51));&quot;&gt;No&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="320" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="2vdST1qDRZOJ155fcXQ3-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" value="&lt;font style=&quot;font-size: 16px; color: light-dark(rgb(0, 0, 0), rgb(128, 255, 0));&quot;&gt;Yes&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="10" y="665" as="geometry" />
+        </mxCell>
+        <mxCell id="TTIczvkSdr2adLJTEuLy-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="Ending Idioms operations and moving to Program Analysis component&amp;nbsp;" vertex="1">
+          <mxGeometry height="90" width="240" x="-270" y="875" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="oJMh3IyfVrhq-1T__N3I" name="Program-Analysis">
+    <mxGraphModel dx="1331" dy="1484" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="erhpNvF9NvfYSuOg2bcC-4" edge="1" parent="1" source="R3ty_vlV7fImDlgCkT2S-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="erhpNvF9NvfYSuOg2bcC-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-170" y="-10" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R3ty_vlV7fImDlgCkT2S-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#CCFFFF);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0)); font-size: 16px;&quot;&gt;Program Analysis&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="80" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEanmejybsTe_Dc2yXqB-8" edge="1" parent="1" source="erhpNvF9NvfYSuOg2bcC-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="erhpNvF9NvfYSuOg2bcC-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="erhpNvF9NvfYSuOg2bcC-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Get Methods with Logical Constructs from Idioms" vertex="1">
+          <mxGeometry height="80" width="200" x="-270" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEanmejybsTe_Dc2yXqB-5" edge="1" parent="1" source="erhpNvF9NvfYSuOg2bcC-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ZEanmejybsTe_Dc2yXqB-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="erhpNvF9NvfYSuOg2bcC-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;" value="Build Basic Blocks (BB)&amp;nbsp;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(154, 199, 191));&quot;&gt;Group sequential logical instructions until branch&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="100" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEanmejybsTe_Dc2yXqB-6" edge="1" parent="1" source="ZEanmejybsTe_Dc2yXqB-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ZEanmejybsTe_Dc2yXqB-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEanmejybsTe_Dc2yXqB-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Build Control Flow Graph (CFG)&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(154, 199, 191));&quot;&gt;Nodes = Basic Blocks&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(213, 232, 212));&quot;&gt;Edges = Branches / Jumps&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="360" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEanmejybsTe_Dc2yXqB-7" edge="1" parent="1" source="ZEanmejybsTe_Dc2yXqB-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ZEanmejybsTe_Dc2yXqB-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEanmejybsTe_Dc2yXqB-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Analyze Data Usage:&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(154, 199, 191));&quot;&gt;Identify Variables&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(213, 232, 212));&quot;&gt;Track Definitions, Uses&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 204));&quot;&gt;Track Updates&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="360" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="ZuLmKAr95Pn0qctVOHiB-3" edge="1" parent="1" source="ZEanmejybsTe_Dc2yXqB-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ZuLmKAr95Pn0qctVOHiB-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEanmejybsTe_Dc2yXqB-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Build Data Flow Graph (DFG)&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(103, 171, 159));&quot;&gt;Node per variable&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(213, 232, 212));&quot;&gt;Edge = value flow&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="100" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="ZuLmKAr95Pn0qctVOHiB-2" edge="1" parent="1" source="ZuLmKAr95Pn0qctVOHiB-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="erhpNvF9NvfYSuOg2bcC-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-160" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZuLmKAr95Pn0qctVOHiB-7" edge="1" parent="1" source="ZuLmKAr95Pn0qctVOHiB-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ZuLmKAr95Pn0qctVOHiB-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZuLmKAr95Pn0qctVOHiB-1" parent="1" style="rhombus;whiteSpace=wrap;html=1;container=0;" value="&amp;nbsp; &amp;nbsp;All Methods&amp;nbsp; &amp;nbsp; &amp;nbsp; Processed?&amp;nbsp; &amp;nbsp;" vertex="1">
+          <mxGeometry height="110" width="160" x="-240" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="qLRJZF0tisffnnqGzL0Q-2" edge="1" parent="1" source="ZuLmKAr95Pn0qctVOHiB-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="qLRJZF0tisffnnqGzL0Q-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZuLmKAr95Pn0qctVOHiB-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Output Methods with CFG &amp;amp; DFG to Data Flow analysis" vertex="1">
+          <mxGeometry height="80" width="200" x="-260" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="qLRJZF0tisffnnqGzL0Q-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="Ending Program Analysis operations and moving to Data Flow Analysis component&amp;nbsp;" vertex="1">
+          <mxGeometry height="90" width="240" x="140" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="xgaM93mk23qxvwuCZDVX-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" value="&lt;font style=&quot;font-size: 16px; color: light-dark(rgb(0, 0, 0), rgb(128, 255, 0));&quot;&gt;Yes&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-210" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="N3tuatsr6ezBvMsIeiSQ-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" value="&lt;font style=&quot;font-size: 16px; color: light-dark(rgb(0, 0, 0), rgb(255, 51, 51));&quot;&gt;No&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-80" y="230" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="jfjmw8c3FCV6XSkGOwp-" name="Data-Flow-Analysis">
+    <mxGraphModel dx="1131" dy="1251" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GdY6Woc0dNvISr0pY1ww-3" edge="1" parent="1" source="z_ilfJSXjToxZN5zmbks-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.4;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="GdY6Woc0dNvISr0pY1ww-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-160" y="-40" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="z_ilfJSXjToxZN5zmbks-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#CCE5FF);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0)); font-size: 16px;&quot;&gt;Data Flow Analysis&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="110" y="-80" as="geometry" />
+        </mxCell>
+        <mxCell id="3ZCHxKzERVZEXgp2rOnb-1" edge="1" parent="1" source="GdY6Woc0dNvISr0pY1ww-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="GdY6Woc0dNvISr0pY1ww-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="220" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GdY6Woc0dNvISr0pY1ww-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Get Methods with CFG &amp;amp; DFG from Program Analysis" vertex="1">
+          <mxGeometry height="80" width="200" x="-250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3ZCHxKzERVZEXgp2rOnb-3" edge="1" parent="1" source="GdY6Woc0dNvISr0pY1ww-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="3ZCHxKzERVZEXgp2rOnb-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GdY6Woc0dNvISr0pY1ww-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Identify Variables and Data Definitions (Def)" vertex="1">
+          <mxGeometry height="80" width="200" x="50" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="3ZCHxKzERVZEXgp2rOnb-5" edge="1" parent="1" source="3ZCHxKzERVZEXgp2rOnb-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="3ZCHxKzERVZEXgp2rOnb-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3ZCHxKzERVZEXgp2rOnb-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Track Data Uses (Use)&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(154, 199, 191));&quot;&gt;Where variables are read&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="300" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="3ZCHxKzERVZEXgp2rOnb-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Track Updates / Assignments&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(154, 199, 191));&quot;&gt;Where variables are modified&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="550" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="3ZCHxKzERVZEXgp2rOnb-8" edge="1" parent="1" source="3ZCHxKzERVZEXgp2rOnb-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="3ZCHxKzERVZEXgp2rOnb-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3ZCHxKzERVZEXgp2rOnb-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Build Variable Flow Graph (DFG per variable)&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(154, 199, 191));&quot;&gt;Nodes = Variables&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(213, 232, 212));&quot;&gt;Edges = value flow / update&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="550" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="Zh09C8aPZo-6opGZP5cw-3" edge="1" parent="1" source="3ZCHxKzERVZEXgp2rOnb-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="Zh09C8aPZo-6opGZP5cw-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3ZCHxKzERVZEXgp2rOnb-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Integrate DFG into Method Data Structure" vertex="1">
+          <mxGeometry height="80" width="200" x="300" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="Zh09C8aPZo-6opGZP5cw-2" edge="1" parent="1" source="Zh09C8aPZo-6opGZP5cw-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="GdY6Woc0dNvISr0pY1ww-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-160" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zh09C8aPZo-6opGZP5cw-5" edge="1" parent="1" source="Zh09C8aPZo-6opGZP5cw-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Zh09C8aPZo-6opGZP5cw-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Zh09C8aPZo-6opGZP5cw-1" parent="1" style="rhombus;whiteSpace=wrap;html=1;container=0;" value="&amp;nbsp; &amp;nbsp;All Methods&amp;nbsp; &amp;nbsp; &amp;nbsp; Processed?&amp;nbsp; &amp;nbsp;" vertex="1">
+          <mxGeometry height="110" width="160" x="-240" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="UU3o5_bLltTgZ2MQiwbR-2" edge="1" parent="1" source="Zh09C8aPZo-6opGZP5cw-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="UU3o5_bLltTgZ2MQiwbR-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Zh09C8aPZo-6opGZP5cw-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Output Methods with Updated Data Flow Info" vertex="1">
+          <mxGeometry height="80" width="200" x="-260" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="UU3o5_bLltTgZ2MQiwbR-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="Ending Data Flow Analysis operations and moving to Type Analysis component&amp;nbsp;" vertex="1">
+          <mxGeometry height="90" width="240" x="120" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="-_orcrN-OMkl9S8kyMFP-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" value="&lt;font style=&quot;font-size: 16px; color: light-dark(rgb(0, 0, 0), rgb(128, 255, 0));&quot;&gt;Yes&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-210" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="cKMTOrJT7B07ZcRJee-T-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" value="&lt;font style=&quot;font-size: 16px; color: light-dark(rgb(0, 0, 0), rgb(255, 51, 51));&quot;&gt;No&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-100" y="180" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="TaEdr6CyoyN8jCxPlN-N" name="Type-Analysis">
+    <mxGraphModel dx="1253" dy="1393" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-g9gepJpaobV2fX8EM4N-2" edge="1" parent="1" source="ejP4cthC8gXi1Kp8U2aK-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="-g9gepJpaobV2fX8EM4N-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-180" y="-10" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ejP4cthC8gXi1Kp8U2aK-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#CCCCFF);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0)); font-size: 16px;&quot;&gt;Type Analysis&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="90" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="CqcjWkQUZ6BdaoqOYzsE-8" edge="1" parent="1" source="-g9gepJpaobV2fX8EM4N-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="CqcjWkQUZ6BdaoqOYzsE-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-g9gepJpaobV2fX8EM4N-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Get Methods with DFG &amp;amp; CFG from Data Flow Analysis" vertex="1">
+          <mxGeometry height="80" width="200" x="-280" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="CqcjWkQUZ6BdaoqOYzsE-1" edge="1" parent="1" source="CqcjWkQUZ6BdaoqOYzsE-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="CqcjWkQUZ6BdaoqOYzsE-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CqcjWkQUZ6BdaoqOYzsE-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;font style=&quot;&quot;&gt;Analyze Variable Assignment&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(154, 199, 191));&quot;&gt;Determine type from literals, object creation, casts, etc.&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="60" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="CqcjWkQUZ6BdaoqOYzsE-3" edge="1" parent="1" source="CqcjWkQUZ6BdaoqOYzsE-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="CqcjWkQUZ6BdaoqOYzsE-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CqcjWkQUZ6BdaoqOYzsE-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font style=&quot;&quot;&gt;Propagate Types Through DFG&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(154, 199, 191), rgb(154, 199, 191));&quot;&gt;Use data flow edges to infer variable types&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="CqcjWkQUZ6BdaoqOYzsE-5" edge="1" parent="1" source="CqcjWkQUZ6BdaoqOYzsE-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="CqcjWkQUZ6BdaoqOYzsE-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CqcjWkQUZ6BdaoqOYzsE-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font style=&quot;&quot;&gt;Resolve Type Conflicts&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(154, 199, 191));&quot;&gt;Check incompatible types&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(213, 232, 212), rgb(213, 232, 212));&quot;&gt;Apply type promotion or cast rules&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="1Mu0dedBIr3W6IlGBL8_-2" edge="1" parent="1" source="CqcjWkQUZ6BdaoqOYzsE-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="1Mu0dedBIr3W6IlGBL8_-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CqcjWkQUZ6BdaoqOYzsE-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Update Method Data Structures with Type Information" vertex="1">
+          <mxGeometry height="80" width="200" x="60" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="1Mu0dedBIr3W6IlGBL8_-3" edge="1" parent="1" source="1Mu0dedBIr3W6IlGBL8_-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="CqcjWkQUZ6BdaoqOYzsE-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-200" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1Mu0dedBIr3W6IlGBL8_-5" edge="1" parent="1" source="1Mu0dedBIr3W6IlGBL8_-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1Mu0dedBIr3W6IlGBL8_-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1Mu0dedBIr3W6IlGBL8_-1" parent="1" style="rhombus;whiteSpace=wrap;html=1;container=0;" value="&amp;nbsp; &amp;nbsp;All Methods&amp;nbsp; &amp;nbsp; &amp;nbsp; Processed?&amp;nbsp; &amp;nbsp;" vertex="1">
+          <mxGeometry height="110" width="160" x="-260" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="KS-viraJhTvGELraZhk0-2" edge="1" parent="1" source="1Mu0dedBIr3W6IlGBL8_-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="KS-viraJhTvGELraZhk0-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1Mu0dedBIr3W6IlGBL8_-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Output Methods with Type Info to Structuring" vertex="1">
+          <mxGeometry height="80" width="200" x="-280" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="KS-viraJhTvGELraZhk0-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="Ending Type Analysis operations and moving to Structuring component&amp;nbsp;" vertex="1">
+          <mxGeometry height="90" width="240" x="50" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="4ZicEJLg4LEBmv1z_NiA-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" value="&lt;font style=&quot;font-size: 16px; color: light-dark(rgb(0, 0, 0), rgb(128, 255, 0));&quot;&gt;Yes&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-230" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="kl_Uj3b24ZR0ZlRARPWj-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" value="&lt;font style=&quot;font-size: 16px; color: light-dark(rgb(0, 0, 0), rgb(255, 51, 51));&quot;&gt;No&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-100" y="220" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="-26sLccODOOqiRfljH_w" name="Structuring">
+    <mxGraphModel dx="1131" dy="1251" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fHyMrfrrtDS-1mmL7Ovo-2" edge="1" parent="1" source="EtgRlKJdgN2aJfQOKDSp-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="fHyMrfrrtDS-1mmL7Ovo-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EtgRlKJdgN2aJfQOKDSp-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#E5CCFF);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0)); font-size: 16px;&quot;&gt;Structuring&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="90" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="xChSaufvaUAo1p4fuhpy-17" edge="1" parent="1" source="fHyMrfrrtDS-1mmL7Ovo-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="xChSaufvaUAo1p4fuhpy-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="129.33333333333326" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fHyMrfrrtDS-1mmL7Ovo-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Get Methods with CFG, DFG &amp;amp; Type Info from Type Analysis" vertex="1">
+          <mxGeometry height="80" width="200" x="-240" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="xChSaufvaUAo1p4fuhpy-1" edge="1" parent="1" source="xChSaufvaUAo1p4fuhpy-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="xChSaufvaUAo1p4fuhpy-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xChSaufvaUAo1p4fuhpy-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Identify High-Level Constructs&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(154, 199, 191)); background-color: transparent;&quot;&gt;Loops (for, while)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(213, 232, 212));&quot;&gt;Conditionals (if, switch)&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 204));&quot;&gt;Exception blocks&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="100" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="xChSaufvaUAo1p4fuhpy-3" edge="1" parent="1" source="xChSaufvaUAo1p4fuhpy-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="xChSaufvaUAo1p4fuhpy-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xChSaufvaUAo1p4fuhpy-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Merge Logical Sequences&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: light-dark(rgb(154, 199, 191), rgb(154, 199, 191)); background-color: transparent;&quot;&gt;Combine instructions into structured statements&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="360" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="xChSaufvaUAo1p4fuhpy-5" edge="1" parent="1" source="xChSaufvaUAo1p4fuhpy-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="xChSaufvaUAo1p4fuhpy-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xChSaufvaUAo1p4fuhpy-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Build Structured Method Model&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(154, 199, 191)); background-color: transparent;&quot;&gt;Replace low-level BB/IL sequences with high-level statements&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="360" y="365" as="geometry" />
+        </mxCell>
+        <mxCell id="xChSaufvaUAo1p4fuhpy-7" edge="1" parent="1" source="xChSaufvaUAo1p4fuhpy-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="xChSaufvaUAo1p4fuhpy-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xChSaufvaUAo1p4fuhpy-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Update Program Model with Structured Methods" vertex="1">
+          <mxGeometry height="80" width="200" x="100" y="365" as="geometry" />
+        </mxCell>
+        <mxCell id="xChSaufvaUAo1p4fuhpy-9" edge="1" parent="1" source="xChSaufvaUAo1p4fuhpy-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="xChSaufvaUAo1p4fuhpy-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-160" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xChSaufvaUAo1p4fuhpy-10" edge="1" parent="1" source="xChSaufvaUAo1p4fuhpy-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="xChSaufvaUAo1p4fuhpy-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xChSaufvaUAo1p4fuhpy-11" parent="1" style="rhombus;whiteSpace=wrap;html=1;container=0;" value="&amp;nbsp; &amp;nbsp;All Methods&amp;nbsp; &amp;nbsp; &amp;nbsp; Processed?&amp;nbsp; &amp;nbsp;" vertex="1">
+          <mxGeometry height="110" width="160" x="-220" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="xChSaufvaUAo1p4fuhpy-12" edge="1" parent="1" source="xChSaufvaUAo1p4fuhpy-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="xChSaufvaUAo1p4fuhpy-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xChSaufvaUAo1p4fuhpy-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Output Structured Program for Code Generation" vertex="1">
+          <mxGeometry height="80" width="200" x="-240" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="xChSaufvaUAo1p4fuhpy-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="Ending Structuring operations and moving to Code Generation component&amp;nbsp;" vertex="1">
+          <mxGeometry height="90" width="240" x="90" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="xChSaufvaUAo1p4fuhpy-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" value="&lt;font style=&quot;font-size: 16px; color: light-dark(rgb(0, 0, 0), rgb(128, 255, 0));&quot;&gt;Yes&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-190" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="xChSaufvaUAo1p4fuhpy-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" value="&lt;font style=&quot;font-size: 16px; color: light-dark(rgb(0, 0, 0), rgb(255, 51, 51));&quot;&gt;No&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-60" y="240" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="TaG3rav41i2jx4g8eJl4" name="Code-Generation">
+    <mxGraphModel dx="1131" dy="1251" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8UxO9EyN76lu2YLu03k4-19" edge="1" parent="1" source="j5PJxvRMCcjt6CYJHh9f-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="8UxO9EyN76lu2YLu03k4-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-130" y="30" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j5PJxvRMCcjt6CYJHh9f-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FFCCFF);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0)); font-size: 16px;&quot;&gt;Code Generation&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="100" y="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="8UxO9EyN76lu2YLu03k4-1" edge="1" parent="1" source="8UxO9EyN76lu2YLu03k4-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="8UxO9EyN76lu2YLu03k4-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="159.33333333333326" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8UxO9EyN76lu2YLu03k4-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Get Structured Methods from Structuring&amp;nbsp;" vertex="1">
+          <mxGeometry height="80" width="200" x="-220" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="8UxO9EyN76lu2YLu03k4-3" edge="1" parent="1" source="8UxO9EyN76lu2YLu03k4-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8UxO9EyN76lu2YLu03k4-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8UxO9EyN76lu2YLu03k4-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Translate Structured Model to High-Level Code (C#)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(154, 199, 191));&quot;&gt;Convert statements to code&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="120" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="8UxO9EyN76lu2YLu03k4-5" edge="1" parent="1" source="8UxO9EyN76lu2YLu03k4-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="8UxO9EyN76lu2YLu03k4-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8UxO9EyN76lu2YLu03k4-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Handle Types &amp;amp; Variables&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(154, 199, 191), rgb(154, 199, 191));&quot;&gt;Insert proper type casting&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(154, 199, 191), rgb(213, 232, 212));&quot;&gt;Map variables to identifiers&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="380" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="8UxO9EyN76lu2YLu03k4-7" edge="1" parent="1" source="8UxO9EyN76lu2YLu03k4-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="8UxO9EyN76lu2YLu03k4-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8UxO9EyN76lu2YLu03k4-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Handle Control Flow&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(154, 199, 191));&quot;&gt;Generate loops, conditionals&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(213, 232, 212));&quot;&gt;Generate method calls&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="380" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="8UxO9EyN76lu2YLu03k4-9" edge="1" parent="1" source="8UxO9EyN76lu2YLu03k4-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="8UxO9EyN76lu2YLu03k4-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8UxO9EyN76lu2YLu03k4-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Output Method Code&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(154, 199, 191));&quot;&gt;Save in internal representation&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(154, 199, 191));&quot;&gt;.cs file&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="120" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="8UxO9EyN76lu2YLu03k4-11" edge="1" parent="1" source="8UxO9EyN76lu2YLu03k4-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8UxO9EyN76lu2YLu03k4-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-140" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8UxO9EyN76lu2YLu03k4-12" edge="1" parent="1" source="8UxO9EyN76lu2YLu03k4-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="8UxO9EyN76lu2YLu03k4-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8UxO9EyN76lu2YLu03k4-13" parent="1" style="rhombus;whiteSpace=wrap;html=1;container=0;" value="&amp;nbsp; &amp;nbsp;All Methods&amp;nbsp; &amp;nbsp; &amp;nbsp; Processed?&amp;nbsp; &amp;nbsp;" vertex="1">
+          <mxGeometry height="110" width="160" x="-200" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="8UxO9EyN76lu2YLu03k4-14" edge="1" parent="1" source="8UxO9EyN76lu2YLu03k4-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8UxO9EyN76lu2YLu03k4-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8UxO9EyN76lu2YLu03k4-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Output Complete Decompiled Program" vertex="1">
+          <mxGeometry height="80" width="200" x="-220" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="8UxO9EyN76lu2YLu03k4-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="End of Code Generation&lt;div&gt;Decompiled Program!&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="240" x="110" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="8UxO9EyN76lu2YLu03k4-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" value="&lt;font style=&quot;font-size: 16px; color: light-dark(rgb(0, 0, 0), rgb(128, 255, 0));&quot;&gt;Yes&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-170" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="8UxO9EyN76lu2YLu03k4-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;" value="&lt;font style=&quot;font-size: 16px; color: light-dark(rgb(0, 0, 0), rgb(255, 51, 51));&quot;&gt;No&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-40" y="270" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="427X4a3_WVkMO7pB8hXi" name="GUI-Bonus">
+    <mxGraphModel dx="1024" dy="614" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wV23dru9fdoe5faTTWWo-1" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0)); font-size: 16px;&quot;&gt;GUI&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FFCCE6);" vertex="1" parent="1">
+          <mxGeometry x="90" width="200" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

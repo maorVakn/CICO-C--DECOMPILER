@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.3">
+  <diagram name="‫עמוד-1‬" id="RHLMEs_v-qyIQ056Q6IQ">
+    <mxGraphModel dx="1781" dy="996" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="V153pbpIJXldlTzp2XHh-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="V153pbpIJXldlTzp2XHh-1" target="V153pbpIJXldlTzp2XHh-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-1" value="Loading an EXE file" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-40" y="-270" width="130" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="V153pbpIJXldlTzp2XHh-2" target="V153pbpIJXldlTzp2XHh-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-2" value="Getting the absolute path to an EXE file" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="260" y="-270" width="130" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="V153pbpIJXldlTzp2XHh-4" target="V153pbpIJXldlTzp2XHh-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-4" value="Opening the file for reading" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="540" y="-270" width="130" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="V153pbpIJXldlTzp2XHh-6" target="V153pbpIJXldlTzp2XHh-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-6" value="File Validation (Validator)" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="540" y="-140" width="130" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="V153pbpIJXldlTzp2XHh-8" target="V153pbpIJXldlTzp2XHh-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="V153pbpIJXldlTzp2XHh-8" target="V153pbpIJXldlTzp2XHh-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-8" value="Is the file an EXE?" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="240" y="-20" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-10" value="Printing an error message" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="540" width="130" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="V153pbpIJXldlTzp2XHh-12" target="V153pbpIJXldlTzp2XHh-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-12" value="Creating an internal data structure (Metadata Model)" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-40" width="130" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="V153pbpIJXldlTzp2XHh-16" target="V153pbpIJXldlTzp2XHh-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-16" value="Sending information to logic layer" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-40" y="140" width="130" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-18" value="Ending loader operations and moving to disassembler component" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="192.5" y="240" width="265" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-21" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 51, 51)); font-size: 18px;&quot;&gt;Error&lt;/font&gt;" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="430" y="10" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="V153pbpIJXldlTzp2XHh-22" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(102, 255, 102)); font-size: 18px;&quot;&gt;valid&lt;/font&gt;" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="132.5" y="10" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
